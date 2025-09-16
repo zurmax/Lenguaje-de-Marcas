@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>compras de una maruja</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            var valorcompra,descuento10,totalcondescuento10,descuento20,totalcondescuento20;
+            valorcompra = parseFloat(prompt("ingrese el valor de la compra"));
+            if (valorcompra<50) {
+                document.write("no hay descuento, el valor de la compra es: "+valorcompra);
+            }
+             else if (valorcompra>=100){
+                descuento20=valorcompra*0.20 ;
+                totalcondescuento20=valorcompra-descuento20;
+                document.write("se aplica un descuento del 20% tu compra vale:" +totalcondescuento20);
+            }
+            else 
+            {
+                descuento20=valorcompra*0.10 ;
+                totalcondescuento10 = valorcompra-descuento10;
+                document.write("se aplica un descuento del 10% tu compra vale: "+totalcondescuento10);
+            }
+
+
+        </script>
+    </body>
+</html>
